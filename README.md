@@ -1,16 +1,18 @@
-## Hi there 👋
+# Sophia Smith
 
-<!--
-**sophia-lucile/sophia-lucile** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, GitHub! 👋
 
-Here are some ideas to get you started:
+I'm Sophia Smith, a student at Brigham Young University-Idaho interested in educational technology development. Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- I'm currently learning course design and implementation, and institutional methods of technology.
+- My goals are to help reform the education system and develop technology and curriculum that enables more students throughout the world to access personalized education.
+- Ask me about my work experiences and educational philosophies!
+
+## Let's Connect!
+
+- Here is my LinkedIn profile: www.linkedin.com/in/sophia-lucile 
+- Here is my Instagram profile: https: www.instagram.com/sophia.lucile/?hl=en
+
+Feel free to explore my repositories and don't hesitate to reach out! 🚀
